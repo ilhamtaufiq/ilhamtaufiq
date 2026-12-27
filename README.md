@@ -1,32 +1,41 @@
-# Ilham Taufiq
+<p align="center">
+  <samp>
+    <a href="https://arumanis.cianjur.space">arumanis</a> ·
+    <a href="https://arsgis.cianjur.space">arsgis</a> ·
+    <a href="https://pertamak.cianjur.space">pertamak</a> ·
+    <a href="https://financa.cianjur.space">financa</a> ·
+    <a href="https://x.com/ilhamtopiq">x</a> ·
+    <a href="mailto:ilhamtaufiq97@gmail.com">email</a>
+  </samp>
+</p>
 
-**Indie developer from Cianjur, Indonesia.** I design, build, ship, and maintain software products end to end: frontend, backend, mobile, GIS, and the servers they run on.
+### Ilham Taufiq
 
-Most of what I build runs in production and is used every day by field teams and operators, not demos. I prefer small, durable systems I can run myself: self-hosted infrastructure, open-source code, and boring technology where it counts.
+Developer in Cianjur, Indonesia. I build software that field teams and operators use every day: drinking-water and sanitation monitoring, WebGIS for piped water networks, mobile apps for reporting from the field.
 
-## Currently building
+I work across the whole stack and run the servers too, from the first sketch to production deploys and long-term maintenance. Small, durable, self-hosted systems over demos.
 
-- **[arumanis](https://github.com/ilhamtaufiq/arumanis)** - open-source collective project for drinking-water and sanitation monitoring in Cianjur Regency: web portal, mobile app with document scanning and GPS photo reporting, and a supervisor panel ([arumanis-pengawasan](https://github.com/ilhamtaufiq/arumanis-pengawasan)). Live at [arumanis.cianjur.space](https://arumanis.cianjur.space).
-- **[arsgis](https://github.com/ilhamtaufiq/arsgis)** - WebGIS for piped water networks: PostGIS spatial data, pipe and customer mapping, and EPANET hydraulic simulation. Live at [arsgis.cianjur.space](https://arsgis.cianjur.space).
-- **[apiamis](https://github.com/ilhamtaufiq/apiamis)** - Rust/Axum API backend powering the arumanis ecosystem.
-- **[Pertamak](https://github.com/ilhamtaufiq/pertamak)** - operations system for parks and cemeteries management: work journals, GPS photos, and duty schedules. Laravel, React, and Expo. Live at [pertamak.cianjur.space](https://pertamak.cianjur.space).
-- **[Financa](https://github.com/ilhamtaufiq/financa)** - bookkeeping SaaS. Live at [financa.cianjur.space](https://financa.cianjur.space).
-- **[TPM](https://github.com/ilhamtaufiq/tpm)** - operations and finance super app built with Expo. Live at [tpm.cianjur.space](https://tpm.cianjur.space).
+#### Currently building
 
-## Stack I reach for
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **[arumanis](https://github.com/ilhamtaufiq/arumanis)** ([live](https://arumanis.cianjur.space)) | Open-source collective project monitoring drinking water and sanitation in Cianjur Regency: web portal, mobile app with document scanning and GPS photo reporting, supervisor panel ([arumanis-pengawasan](https://github.com/ilhamtaufiq/arumanis-pengawasan)) | TypeScript, React, Bun/Hono, Capacitor |
+| **[arsgis](https://github.com/ilhamtaufiq/arsgis)** ([live](https://arsgis.cianjur.space)) | WebGIS for piped water networks: pipe and customer mapping, EPANET hydraulic simulation | Rust, React, PostgreSQL/PostGIS |
+| **[apiamis](https://github.com/ilhamtaufiq/apiamis)** | API backend powering the arumanis ecosystem | Rust/Axum, MySQL |
+| **[Pertamak](https://github.com/ilhamtaufiq/pertamak)** ([live](https://pertamak.cianjur.space)) | Operations system for parks and cemeteries management: work journals, GPS photos, duty schedules | Laravel, React, Expo |
+| **[Financa](https://github.com/ilhamtaufiq/financa)** ([live](https://financa.cianjur.space)) | Bookkeeping SaaS | TypeScript |
+| **[TPM](https://github.com/ilhamtaufiq/tpm)** ([live](https://tpm.cianjur.space)) | Operations and finance super app | Expo |
 
-TypeScript / React, Rust / Axum, PHP / Laravel, Expo / React Native, PostgreSQL + PostGIS, MySQL, Bun / Hono, Leaflet, Docker / Coolify, Cloudflare.
+#### Tools I reach for
 
-## How I work
+`TypeScript` `React` `Rust` `Axum` `PHP` `Laravel` `Expo` `PostgreSQL` `PostGIS` `MySQL` `Bun` `Hono` `Leaflet` `Docker` `Coolify` `Cloudflare`
 
-- Solo or in a small team, from the first sketch to production deploy and long-term maintenance.
+#### How I work
+
 - Ship to real users early, then iterate from field feedback.
 - Self-host where it makes sense; keep running costs low and predictable.
 - Open-source by default (MIT): the code is public, the data stays with its owners.
 
-## Elsewhere
-
-- X: [@ilhamtopiq](https://x.com/ilhamtopiq)
-- Email: [ilhamtaufiq97@gmail.com](mailto:ilhamtaufiq97@gmail.com)
-
-[![@ilhamtaufiq's Holopin board](https://holopin.io/api/user/board?user=ilhamtaufiq)](https://holopin.io/@ilhamtaufiq)
+<p align="center">
+  <samp>Cianjur, Indonesia · <a href="https://x.com/ilhamtopiq">@ilhamtopiq</a> · <a href="mailto:ilhamtaufiq97@gmail.com">ilhamtaufiq97@gmail.com</a></samp>
+</p>
