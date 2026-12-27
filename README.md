@@ -11,9 +11,9 @@
 
 ### 👋 Ilham Taufiq
 
-Developer di Cianjur, Indonesia 🇮🇩. Saya membangun perangkat lunak yang dipakai tim lapangan dan operator setiap hari: pemantauan air minum dan sanitasi, WebGIS jaringan perpipaan, dan aplikasi mobile untuk pelaporan dari lapangan.
+Developer di Cianjur 🇮🇩. Sehari-hari saya membuat dan mengurus aplikasi yang dipakai petugas lapangan: pemantauan pekerjaan air minum dan sanitasi, peta jaringan pipa, jurnal kegiatan, sampai pembukuan.
 
-Saya mengerjakan seluruh stack sekaligus menjalankan servernya, dari sketsa pertama sampai deploy production dan pemeliharaan jangka panjang. Sistem kecil, tahan lama, dan self-hosted, bukan sekadar demo.
+Sebagian besar saya kerjakan sendiri, dari tampilan, API, aplikasi mobile, sampai server tempat aplikasi itu jalan. Kalau ada yang bermasalah di lapangan, biasanya saya juga yang memperbaikinya.
 
 #### 🚀 Sedang dibangun
 
@@ -32,9 +32,9 @@ Saya mengerjakan seluruh stack sekaligus menjalankan servernya, dari sketsa pert
 
 #### 💡 Cara saya bekerja
 
-- 🚢 Rilis ke pengguna nyata sejak awal, lalu iterasi dari masukan lapangan.
-- 🖥️ Self-hosted sebisa mungkin; biaya operasional rendah dan terprediksi.
-- 🔓 Sumber terbuka secara bawaan (MIT): kodenya publik, datanya tetap milik pemiliknya.
+- 🚢 Aplikasi dirilis begitu sudah bisa dipakai. Sisanya diperbaiki sambil jalan, dari laporan penggunanya.
+- 🖥️ Servernya saya kelola sendiri, jadi tahu persis aplikasi jalan di mana dan biayanya berapa.
+- 🔓 Kode proyek-proyek di atas terbuka (MIT). Datanya tidak, data pekerjaan tetap milik instansi atau pemiliknya.
 
 #### 📊 Statistik GitHub
 
